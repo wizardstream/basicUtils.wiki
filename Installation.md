@@ -3,7 +3,6 @@
 
 This page will detail the steps for installing **BasicUtils**.
 
-````markdown
 # Installation
 
 To install **BasicUtils**, follow these simple steps:
@@ -14,7 +13,7 @@ Clone the repository and navigate to the `basicUtils` directory:
 ```bash
 git clone https://github.com/wizardstream/basicUtils.git
 cd basicUtils
-````
+```
 
 ### 2. Download via `curl`
 
