@@ -1,5 +1,5 @@
 
-### **2. Installation**
+### **Installation**
 
 This page will detail the steps for installing **BasicUtils**.
 
