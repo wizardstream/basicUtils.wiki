@@ -30,7 +30,7 @@ $ basicUtils -echo Text
 ```
 It can be written as `-echo` or `-e`.
 
-**NOTE:** As of bU-V.0.0.2 (Version as of writing this) it can't handle spaces. Any spaces must be portrayed with a dash, `-`, or an underscore, `_`.
+**NOTE:** Any versions before V.0.0.3 can not handle spaces when echoing. All later versions can.
 
 # Moderate Commands
 These commands are slightly more complicated than the first 3, but are still easy to use.
