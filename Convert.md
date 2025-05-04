@@ -18,3 +18,4 @@ Would output:
 ```bash
 5000.0
 ```
+**NOTE:** All units must be in **LOWER CASE**.
