@@ -5,6 +5,17 @@ This page will detail the steps for installing **BasicUtils**.
 
 # Installation
 
+Before you begin installing, make sure you have `python3`, `pip`, and `colorama` installed with
+```bash
+sudo pacman -S python3
+sudo pacman -S python-pip
+pip install colorama
+```
+If `colorama` won't install, try
+```bash
+pip install --break-system-packages colorama
+```
+
 To install **BasicUtils**, follow these simple steps:
 
 ### 1. Download via GitHub
