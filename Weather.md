@@ -7,4 +7,4 @@ basicUtils -weather Berlin
 #         🌥️ Condition: Few clouds
 #         💧 Humidity: 76%
 ```
-**NOTE:** This one has emojis
+**NOTE:** Your own API key must be provided from OpenWeather and put into `basicUtils.py`: Line-49
